@@ -35222,10 +35222,10 @@ div.footer-title h5 {
 .js .swym-storefront-layout-empty-wishlist-title {
   display: none !important;
 }
-.js .swym-storefront-layout-close-button svg {
+/* .js .swym-storefront-layout-close-button svg {
   width: 15px !important;
   height: 15px !important;
-}
+} */
 .js .swym-storefront-layout-close-button svg path {
   stroke-width: 1 !important;
 }
