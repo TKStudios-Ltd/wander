@@ -35265,7 +35265,8 @@ div.footer-title h5 {
   border: 1px solid #000 !important;
   width: inherit;
 }
-.js .swym-storefront-layout-grid-item-title {
+.js .swym-storefront-layout-grid-item-title,
+.js swym-storefront-layout-as-drawer .swym-storefront-layout-tab-button {
   font-family: var(--FONT-STACK-SUBHEADING) !important;
   letter-spacing: 1px;
   text-transform: uppercase;
