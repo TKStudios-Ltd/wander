@@ -35222,10 +35222,10 @@ div.footer-title h5 {
 .js .swym-storefront-layout-empty-wishlist-title {
   display: none !important;
 }
-/* .js .swym-storefront-layout-close-button svg {
-  width: 15px !important;
-  height: 15px !important;
-} */
+.js .swym-storefront-layout-close-button svg {
+  width: 20px !important;
+  height: 20px !important;
+}
 .js .swym-storefront-layout-close-button svg path {
   stroke-width: 1 !important;
 }
@@ -35265,14 +35265,19 @@ div.footer-title h5 {
   border: 1px solid #000 !important;
   width: inherit;
 }
-.js .swym-storefront-layout-grid-item-title,
-.js swym-storefront-layout-as-drawer .swym-storefront-layout-tab-button {
+.js .swym-storefront-layout-grid-item-title {
   font-family: var(--FONT-STACK-SUBHEADING) !important;
   letter-spacing: 1px;
   text-transform: uppercase;
   font-size: 11px !important;
   font-weight: 600 !important;
   color: #000;
+}
+.js swym-storefront-layout-as-drawer .swym-storefront-layout-tab-button {
+  font-family: var(--FONT-STACK-SUBHEADING) !important;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 10px !important;
 }
 .js .swym-storefront-layout-grid-item-price-variant {
   display: none !important;
