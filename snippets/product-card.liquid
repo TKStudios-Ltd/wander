@@ -174,7 +174,7 @@
               <span class="product-meta__item product-meta__collection">{{ collection_title | escape }}</span>
             {%- endunless -%}
 
-            {%- assign hidden_collection_locations = 'Amalfi Golden Hour|Sunwashed Amalfi Coast' | split: '|' -%}
+            {%- assign hidden_collection_locations = 'Amalfis Golden Hour|Sunwashed Amalfi Coast' | split: '|' -%}
             {%- unless location_text == blank or hidden_collection_locations contains collection_title -%}
               <span class="product-meta__item product-meta__location hide-mob hide-tablet">{{ location_text | escape }}</span>
             {%- endunless -%}
