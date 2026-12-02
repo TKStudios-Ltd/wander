@@ -35193,6 +35193,7 @@ div.footer-title h5 {
 }
 .js .swym-storefront-layout-grid-item-image-container {
   width: 58px !important;
+  border-radius: 0 !important;
 }
 .js .swym-storefront-layout-grid-item-option-button {
   align-items: center;
@@ -35270,8 +35271,11 @@ div.footer-title h5 {
   letter-spacing: 1px;
   text-transform: uppercase;
   font-size: 11px !important;
-  font-weight: 600 !important;
   color: #000;
+  margin-bottom: 0 !important;
+}
+.js swym-storefront-layout-as-drawer .swym-storefront-layout-delete-btn.swym-storefront-layout-grid-item-option-button svg {
+  padding: 1px !important;
 }
 .js swym-storefront-layout-as-drawer .swym-storefront-layout-body {
   overflow: hidden !important;
@@ -35300,6 +35304,9 @@ div.footer-title h5 {
   background: transparent;
   padding: 0 !important;
   border: none !important;
+}
+.js .swym-storefront-layout-grid-item-add-to-cart-button {
+  min-width: auto !important;
 }
 .js #swym-storefront-layout-container .swym-storefront-layout-grid-item-content .swym-storefront-layout-grid-item-action-container button.swym-variant-selector svg {
   height: 6px;
