@@ -35249,7 +35249,9 @@ div.footer-title h5 {
   letter-spacing: .5px !important;
 }
 .js swym-storefront-layout-login-user .swym-storefront-layout-login-button,
-.js .swym-storefront-layout-empty-sfl-view-cart-button {
+.js .swym-storefront-layout-empty-sfl-view-cart-button,
+.js .swym-storefront-layout-empty-state-cta-button,
+.js swym-storefront-layout-as-drawer .swym-storefront-layout-share-footer-share-btn-full {
   font-family: var(--FONT-STACK-SUBHEADING) !important;
   text-transform: uppercase;
   font-size: 10px !important;
