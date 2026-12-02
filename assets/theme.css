@@ -35192,7 +35192,10 @@ div.footer-title h5 {
   align-items: center;
 }
 .js .swym-storefront-layout-grid-item-image-container {
-  width: 58px !important;
+  width: 100% !important;
+  max-width: 50px;
+  max-height: 50px;
+  background: transparent !important;
   border-radius: 0 !important;
 }
 .js .swym-storefront-layout-grid-item-option-button {
