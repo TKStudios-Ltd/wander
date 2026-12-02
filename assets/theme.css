@@ -35218,7 +35218,8 @@ div.footer-title h5 {
   color: #000 !important;
 }
 .js .swym-storefront-layout-action-tooltip-btn.remove-from-list-button svg,
-.js .swym-storefront-layout-login-heading {
+.js .swym-storefront-layout-login-heading,
+.js .swym-storefront-layout-empty-wishlist-title {
   display: none !important;
 }
 .js .swym-storefront-layout-close-button svg {
@@ -35237,7 +35238,6 @@ div.footer-title h5 {
 .js .swym-storefront-layout-empty-state-divider {
   display: none !important;
 }
-.js .swym-storefront-layout-empty-wishlist-title,
 .js .swym-storefront-layout-empty-sfl-title {
   font-size: 16px !important;
   font-weight: var(--FONT-WEIGHT-BODY) !important;
