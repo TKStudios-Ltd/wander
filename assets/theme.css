@@ -35198,6 +35198,9 @@ div.footer-title h5 {
   background: transparent !important;
   border-radius: 0 !important;
 }
+.js .swym-storefront-layout-grid-item-image-container img.swym-storefront-layout-grid-item-image {
+  object-fit: contain !important;
+}
 .js .swym-storefront-layout-grid-item-option-button {
   align-items: center;
   height: 100%;
