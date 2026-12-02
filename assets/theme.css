@@ -35276,9 +35276,9 @@ div.footer-title h5 {
 .js swym-storefront-layout-as-drawer .swym-storefront-layout-body {
   overflow: hidden !important;
 }
-.js .swym-button.swym-add-to-wishlist-view-product:focus {
-  outline: none;
-  box-shadow: none;
+.js .swym-button.swym-add-to-wishlist-view-product:focus, {
+  outline: none !important;
+  box-shadow: none !important;
 }
 .js swym-storefront-layout-as-drawer .swym-storefront-layout-tab-button {
   font-family: var(--FONT-STACK-SUBHEADING) !important;
