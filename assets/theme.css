@@ -35276,7 +35276,7 @@ div.footer-title h5 {
 .js swym-storefront-layout-as-drawer .swym-storefront-layout-body {
   overflow: hidden !important;
 }
-.js .swym-button.swym-add-to-wishlist-view-product:focus, {
+.js .swym-button.swym-add-to-wishlist-view-product:focus {
   outline: none !important;
   box-shadow: none !important;
 }
