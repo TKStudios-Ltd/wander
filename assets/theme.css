@@ -35233,7 +35233,8 @@ div.footer-title h5 {
 .js swym-storefront-layout-login-user .swym-storefront-layout-login-button svg,
 .js .swym-storefront-layout-empty-wishlist-description,
 .js .swym-storefront-layout-empty-sfl-description,
-.js .swym-storefront-layout-empty-state-card {
+.js .swym-storefront-layout-empty-state-card,
+.js .swym-storefront-layout-empty-state-divider {
   display: none !important;
 }
 .js .swym-storefront-layout-empty-wishlist-title,
