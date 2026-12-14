@@ -711,6 +711,13 @@
 .framing-configurator-landscape [data-room-name="Background 20"].framing-configurator__preview_background.is-vir .fc-preview__frame {
     transform: translateY(-19%) scale(0.55);
 }
+/* Background 21 */
+[data-room-name="Background 21"].framing-configurator__preview_background.is-vir .fc-preview__frame {
+    transform: translateY(-21%) scale(0.45);
+}
+.framing-configurator-landscape [data-room-name="Background 21"].framing-configurator__preview_background.is-vir .fc-preview__frame {
+    transform: translateY(-18%) scale(0.45);
+}
 /* Background 23 */
 [data-room-name="Background 23"].framing-configurator__preview_background.is-vir .fc-preview__frame {
     transform: translateY(-10%) translateX(21%) scale(0.45);
