@@ -34744,14 +34744,14 @@ div.footer-title h5 {
   }
 }
 
-@media (min-width: 768px) and (max-width: 989px) {
+@media (min-width: 768px) and (max-width: 1099px) {
   .product-card .product-card__meta-list .product-meta__collection {
     display: none;
   }
   .product-card .product-card__meta-list .product-meta__item {
-    border-left: none;
-    margin-left: 0;
-    padding-left: 0;
+    border-left: 0 !important;
+    margin-left: 0 !important;
+    padding-left: 0 !important;
   }
 }
 
