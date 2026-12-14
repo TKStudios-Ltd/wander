@@ -34744,7 +34744,7 @@ div.footer-title h5 {
   }
 }
 
-@media (min-width: 768px) and (max-width: 1049px) {
+@media (min-width: 768px) and (max-width: 1099px) {
   .product-card.product-template-custom .product-card__meta-list .product-meta__collection {
     display: none;
   }
