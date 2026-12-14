@@ -34742,6 +34742,9 @@ div.footer-title h5 {
   .search-grid .grid-item {
     width: calc(50% - 4rem) !important;
   }
+  .product-card .product-card__meta-list .product-meta__collection {
+    display: none;
+  }
 }
 
 @media (max-width: 767px) {
